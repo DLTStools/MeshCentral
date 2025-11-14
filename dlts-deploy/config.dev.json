@@ -1,0 +1,24 @@
+{
+  "settings": {
+    "Cert": "meshdev.dlts.dev",
+    "Port": 443,
+    "RedirPort": 80,
+    "AliasPort": 443,
+    "MongoDb": "mongodb://mesh-mongo:27017/meshcentral",
+    "WebRTC": true,
+    "TlsOffload": false,
+    "TlsSni": true
+  },
+  "domains": {
+    "": {
+      "Title": "DLTS Mesh DEV",
+      "NewAccounts": true
+    }
+  },
+  "users": {
+    "admin": {
+      "pass": "Dltsdev2025",
+      "permissions": "admin"
+    }
+  }
+}
